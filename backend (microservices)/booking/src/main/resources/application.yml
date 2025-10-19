@@ -59,6 +59,7 @@ endpoints:
   shutdown:
     enabled: true
 
+
 eureka:
   instance:
     preferIpAddress: true
