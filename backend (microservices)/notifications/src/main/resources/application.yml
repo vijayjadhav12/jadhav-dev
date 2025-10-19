@@ -66,10 +66,6 @@ razorpay:
     key: rzp_live_cSAr7Cm8fMYNOE
     secret: IExSvXorsOkybhY3mqRkZ7Mx
 
-stripe:
-  api:
-    key: 0
-
 
 eureka:
   instance:
