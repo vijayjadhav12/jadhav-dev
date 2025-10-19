@@ -61,11 +61,6 @@ endpoints:
   shutdown:
     enabled: true
 
-razorpay:
-  api:
-    key: rzp_live_cSAr7Cm8fMYNOE
-    secret: IExSvXorsOkybhY3mqRkZ7Mx
-
 
 eureka:
   instance:
